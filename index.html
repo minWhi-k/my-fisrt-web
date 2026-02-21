@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>자기소개 웹사이트</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="DAY6_test.css">
+</head>
+<body>
+
+<header class="header">
+    <h1 class="logo">MY INTRO</h1>
+    <nav class="nav">
+        <a href="#">소개</a>
+        <a href="#">프로필</a>
+        <a href="#">관심사</a>
+        <a href="#">즐겨찾기</a>
+        <a href="#">설문</a>
+    </nav>
+</header>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <h3>📌 메뉴</h3>
+        <ul>
+            <li>자기소개</li>
+            <li>프로필</li>
+            <li>관심사</li>
+            <li>즐겨찾기</li>
+            <li>설문</li>
+        </ul>
+    </aside>
+
+    <main class="main">
+
+        <!-- 자기소개 -->
+        <section class="card highlight">
+            <span class="badge">NEW</span>
+            <h1>🌟 자기소개 홈페이지</h1>
+            <p>
+                <strong>HTML</strong>과 <strong>CSS</strong>로 만든  
+                나만의 웹 페이지입니다.
+            </p>
+        </section>
+
+        <!-- 나에 대해 + 프로필 -->
+        <section class="card-row">
+
+            <section class="card">
+                <span class="badge blue">INFO</span>
+                <h2>👋 나에 대해</h2>
+                <p>
+                    저는 <em>붓싼중학교</em>에 다니는 3학년 학생입니다.<br>
+                    가장 좋아하는 과목은 <b>컴퓨터</b>이고  
+                    <mark>웹 개발자</mark>가 되는 것이 꿈입니다.
+                </p>
+            </section>
+
+            <section class="card">
+                <h2>📷 프로필</h2>
+                <div class="profile-flex">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcAV647oMczw_Dssln-R1IDls981sZxrs3JQ&s">
+                    <div>
+                        <p>이름 : 김철수</p>
+                        <p>나이 : 16</p>
+                        <button class="my-btn">응원하기 👍</button>
+                    </div>
+                </div>
+            </section>
+
+        </section>
+
+        <!-- 관심사 -->
+        <section class="card">
+            <h2>❤️ 관심사</h2>
+            <ul>
+                <li>코딩하기</li>
+                <li>문제 해결하기</li>
+                <li>새로운 것 배우기</li>
+            </ul>
+        </section>
+
+<!-- 즐겨찾기 -->
+<section class="card">
+    <h2>⭐ 즐겨찾기</h2>
+
+    <div class="favorite-row">
+
+        <!-- 즐겨찾기 링크 카드 -->
+        <div class="favorite-card">
+            <h3>🔗 사이트</h3>
+            <ul class="link-list">
+                <li>
+                    <a href="https://www.naver.com" target="_blank">
+                        네이버
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.google.com" target="_blank">
+                        구글
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- 인스타그램 카드 -->
+        <div class="favorite-card center">
+            <a href="https://www.instagram.com/instagram"
+               target="_blank"
+               class="icon-link">
+                <div class="icon">📸</div>
+                <p class="icon-text">@instagram</p>
+            </a>
+        </div>
+
+        <!-- 유튜브 카드 -->
+        <div class="favorite-card center">
+            <a href="https://www.youtube.com"
+               target="_blank"
+               class="icon-link">
+                <div class="icon">▶️</div>
+                <p class="icon-text">유튜브 접속</p>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+        <!-- 유튜브 -->
+        <section class="card">
+            <h2>▶ 좋아하는 영상</h2>
+
+            <div class="youtube-row">
+
+                <!-- 실제 영상 -->
+                <div class="video real-video">
+                    <iframe
+                        src="https://www.youtube.com/embed/9bZkp7q19f0"
+                        title="YouTube video player"
+                        allowfullscreen>
+                    </iframe>
+                    <p>실제 유튜브 영상</p>
+                </div>
+
+                <!-- 썸네일 -->
+                <div class="video">
+                    <div class="thumbnail">
+                        <span class="play">▶</span>
+                        <span class="time">08:10</span>
+                    </div>
+                    <p>CSS 레이아웃</p>
+                </div>
+
+                <div class="video">
+                    <div class="thumbnail">
+                        <span class="play">▶</span>
+                        <span class="time">15:42</span>
+                    </div>
+                    <p>웹사이트 만들기</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 설문 (입력 요소 3종) -->
+        <section class="card">
+            <h2>📝 설문</h2>
+
+            <p>1. 웹 수업은 재미있나요?</p>
+            <label>
+                <input type="radio" name="fun"> 😄 재미있다
+            </label>
+            <label>
+                <input type="radio" name="fun"> 🙂 보통이다
+            </label>
+            <label>
+                <input type="radio" name="fun"> 😐 어렵다
+            </label>
+
+            <p>2. 어떤 내용이 가장 좋았나요?</p>
+            <label>
+                <input type="checkbox"> HTML
+            </label>
+            <label>
+                <input type="checkbox"> CSS
+            </label>
+            <label>
+                <input type="checkbox"> 실습
+            </label>
+
+            <p>3. 하고 싶은 말이 있다면?</p>
+            <textarea rows="4" placeholder="자유롭게 적어주세요"></textarea>
+        </section>
+
+    </main>
+</div>
+
+<footer class="footer">
+    <p>6회차: Animation + Filter + Blend Mode + Online 배포까지 완료 🚀</p>
+</footer>
+
+</body>
+</html>
